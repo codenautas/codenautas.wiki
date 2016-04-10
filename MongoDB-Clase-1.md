@@ -5,44 +5,44 @@ Mongo DB - Clase 1
 3. BSON (http://bsonspec.org/) - Date Type,Binary Data, ObjectId. En mongodb se guarda en bson
 4. Dynamic Schema - Schemaless
 5. MongoDB shell
-mongod
-mongo
-show dbs
-use
-help
-db.help()
-show collections
+   * mongod
+   * mongo
+   * show dbs
+   * use
+   * help
+   * db.help()
+   * show collections
 6. Basic Query Language
-show dbs
-show collections
-db.collection.find()
-db.collection.count()
-db.collection.findOne()
-db.collection.find().limit(10)
-db.collection.find().skip(10).limit(10)
-db.collection.find(query,projection)
+   * show dbs
+   * show collections
+   * db.collection.find()
+   * db.collection.count()
+   * db.collection.findOne()
+   * db.collection.find().limit(10)
+   * db.collection.find().skip(10).limit(10)
+   * db.collection.find(query,projection)
 7. Cursors
-it
-ObjectId y _id
-db.collection.find().toArray() // Carga todo el resultado
-db.collection.find().limit(100).toArray()
-unObj = db.collection.findOne()
-cursor hasNext() y next()
+   * it
+   * ObjectId y _id
+   * db.collection.find().toArray() // Carga todo el resultado
+   * db.collection.find().limit(100).toArray()
+   * unObj = db.collection.findOne()
+   * cursor hasNext() y next()
 8. Queries
-db.collection.find() // especificar que es cada una
-db.collection.find( {price: {$gte:123} } ) //operators por querying
-$gte
-$lte
-$gt
-$lt
-$or
-$and
-$in
-$exists
-dot notation
+   * db.collection.find() // especificar que es cada una
+   * db.collection.find( {price: {$gte:123} } ) //operators por querying
+   * $gte
+   * $lte
+   * $gt
+   * $lt
+   * $or
+   * $and
+   * $in
+   * $exists
+   * dot notation
 9. Sorting
-db.collection.find({}).sort({date:-1})
-Multipes sorting
+   * db.collection.find({}).sort({date:-1})
+   * Multipes sorting
 
 
 Práctica
