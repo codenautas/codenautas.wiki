@@ -1,5 +1,3 @@
-Mongo DB - Clase 1
-
 1. Introducción MongoDB
 2. JSON Types
 3. BSON (http://bsonspec.org/) - Date Type,Binary Data, ObjectId. En mongodb se guarda en bson
