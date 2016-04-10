@@ -46,7 +46,9 @@ Mongo DB - Clase 1
 
 
 Práctica
-Crear un dataset de personas con la siguiente herramienta [http://beta.json-generator.com/](http://beta.json-generator.com/)
+Crear un dataset de personas con la siguiente herramienta 
+[http://beta.json-generator.com/](http://beta.json-generator.com/)
+
 Ejecutar el siguiente comando y luego realizar todas las consultas
 ```shell
 mongoimport --db test --collection people --file people.json
