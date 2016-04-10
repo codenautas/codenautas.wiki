@@ -4,8 +4,6 @@ Mongo DB - Clase 1
 2. JSON Types
 3. BSON (http://bsonspec.org/) - Date Type,Binary Data, ObjectId. En mongodb se guarda en bson
 4. Dynamic Schema - Schemaless
- Hay un system catalog, collections, indexes. Las propiedades son dinamicas. 
-Diferentes tipos de objetos pueden ser tratados como iguales(polimorfismo like)
 5. MongoDB shell
 mongod
 mongo
@@ -70,5 +68,4 @@ mongoimport --db test --collection people --file people.json
 14. Contar cuantas personas hay que trabajan y estudian entre 20 y 30 años. Ordernar por edad
 15. Contar cuantas personas mayores de 50 años estudian. traer solo 3.
 16. Contar cuantas personas mayores de 50 años estudian y trabajan, ordenar por salary.
-
 
