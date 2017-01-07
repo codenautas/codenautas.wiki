@@ -15,4 +15,5 @@ Definido         | 🀩 | 21/6/2017  |
 Expreso          | 🀦 | 21/9/2017  |
 Factible         | 🀧 | 21/12/2017 | 
 General          | 🀨 | 21/3/2018 |
+(Herramientas)   | 🛠 | 21/6/2018 | Solo para herramientas
 Lanzamiento      | 📅 | *21/6/2019* | Sin planificar
