@@ -15,4 +15,4 @@ Definido         | 🀩 | 21/6/2017  |
 Expreso          | 🀦 | 21/9/2017  |
 Factible         | 🀧 | 21/12/2017 | 
 General          | 🀨 | 21/3/2018 |
-Lanzamiento      | 📅 | *21/7/2020* | Sin planificar
+Lanzamiento      | 📅 | *21/6/2019* | Sin planificar
