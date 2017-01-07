@@ -1,0 +1,18 @@
+# Milestones
+
+Los nombres de los milestones serán adjetivos cualquiera ordenados alfabéticamente según la fecha de vencimiento estimada.
+
+Los nombres en *itálica* (u otros intermedios) los vamos a agregar si necesitamos poner fechas intermedias
+
+Nombre           | 🏁 | Fecha      | Obervaciones
+-----------------|---|------------|-------------
+Aceptable        | ✔ | 25/10/2016 |
+Bueno            | ✔ | 21/12/2016 |
+*Centrado*       | 🏃 | 31/1/2017 |
+Común            | 🀨 | 21/3/2017  |
+*Concreto*       |   | 20/4/2017  |
+Definido         | 🀩 | 21/6/2017  |
+Expreso          | 🀦 | 21/9/2017  |
+Factible         | 🀧 | 21/12/2017 | 
+General          | 🀨 | 21/3/2018 |
+Lanzamiento      | 📅 | *21/7/2020* | Sin planificar
