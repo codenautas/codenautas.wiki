@@ -8,7 +8,7 @@ Nombre           | 🏁 | Fecha      | Obervaciones
 -----------------|---|------------|-------------
 Aceptable        | ✔ | 25/10/2016 |
 Bueno            | ✔ | 21/12/2016 |
-*Centrado*       | 🏃 | 31/1/2017 |
+*Centrado*       | 🏃 |  1/3/2017 |
 Común            | 🀨 | 21/3/2017  |
 *Concreto*       |   | 20/4/2017  |
 Definido         | 🀩 | 21/6/2017  |
