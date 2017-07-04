@@ -10,12 +10,13 @@ Aceptable        | ✔ | 25/10/2016 |
 Bueno            | ✔ | 21/12/2016 |
 *Centrado*       | ✔ |  1/3/2017  |
 Común            | ✔ | 21/3/2017  |
-*Concreto*       | 🏃| 20/4/2017   |
-Definido         | 🀩 | 21/6/2017   |
-Expreso          | 🀦 | 21/9/2017   |
+*Concreto*       | ✔| 20/4/2017   |
+Definido         | ✔ | 21/6/2017   |
+Expreso          | 🏃 | 21/9/2017   |
 Factible         | 🀧 | 21/12/2017  | 
 General          | 🀨 | 21/3/2018   |
 Habitual         | 🀩 | 21/6/2018   |
 (Herramientas)   | 🛠 | 21/6/2018   | Solo para herramientas
 Integral         | 🀦 | 21/9/2018   |
+Justo            | 🀧 | 21/12/2018  | 
 Lanzamiento      | 📅 | *21/6/2019* | Sin planificar
