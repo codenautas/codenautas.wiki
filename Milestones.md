@@ -21,3 +21,4 @@ Habitual         | 🀩 | 21/6/2018   |
 Integral         | 🀦 | 21/9/2018   |
 Justo            | 🀧 | 21/12/2018  | 
 Lanzamiento      | 📅 | *21/6/2019* | Sin planificar
+Pospuestos       | 🛌 | *21/6/2020* | No se harán
