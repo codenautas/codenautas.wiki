@@ -13,13 +13,15 @@ Común            | ✔ | 21/3/2017  |
 *Concreto*       | ✔| 20/4/2017   |
 Definido         | ✔ | 21/6/2017   |
 *Difícil*        | ✔ | 17/7/2017   |
-*Directo*        | 🏃 | **19/8/2017** |
-Expreso          | 🚶 | 21/9/2017   |
-Factible         | 🀧 | 21/12/2017  | 
+*Directo*        | ✔ | 19/8/2017   |
+Expreso          | 🏁 | 21/9/2017   |
+*Extendido*      | 🏃 |**30/10/2017**|
+Factible         | 🚶 | 21/12/2017  | 
 General          | 🀨 | 21/3/2018   |
 Habitual         | 🀩 | 21/6/2018   |
 (Herramientas)   | 🛠 | 21/6/2018   | Solo para herramientas
 Integral         | 🀦 | 21/9/2018   |
 Justo            | 🀧 | 21/12/2018  | 
+Kilo             | 🀨 | 21/3/2019   | 
 Lanzamiento      | 📅 | *21/6/2019* | Sin planificar
 Pospuestos       | 🛌 | *21/6/2020* | No se harán
