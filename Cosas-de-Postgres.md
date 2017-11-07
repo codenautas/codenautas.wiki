@@ -1,5 +1,6 @@
 # Eliminar todas las FK
 
+```sql
 do
 $sql$
 declare
@@ -17,3 +18,4 @@ begin
   end loop;
 end;
 $sql$;
+```
