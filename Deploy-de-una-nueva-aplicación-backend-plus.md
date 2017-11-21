@@ -54,13 +54,16 @@ SyslogIdentifier=nombre-compuesto
 WantedBy=multi-user.target
 ```
 
-sudo ln -s /opt/npm/$nombre_dir/local-install/$nombre_dir.service /etc/systemd/system
+## Levantamos el servicio creando el usuario específico. 
 
+```sh
+sudo ln -s /opt/npm/$nombre_dir/local-install/$nombre_dir.service /etc/systemd/system
 sudo useradd -m ${nombre_raya}_user
 sudo chown -R ${nombre_raya}_user .
 sudo chgrp -R runner .
 sudo chmod -R g-w,u+wr,o-wr .
-
 sudo systemctl enable $nombre_dir.service
 sudo systemctl start $nombre_dir.service
+
+wget --no-proxy localhost:9999/nombre-compuesto
 ```
