@@ -67,3 +67,31 @@ sudo systemctl start $nombre_dir.service
 
 wget --no-proxy localhost:9999/nombre-compuesto
 ```
+
+## Forma provisoria de configurar el NGINX
+```sh
+sudo nano /etc/nginx/sites-available/default
+```
+
+# agregar
+
+```nginx
+        location ~ ^/sip?r?/nombre-carpeta/?$ {
+            return 301 $scheme://$host$request_uri/menu;
+        }
+        location ~ /sip?r?/nombre-carpeta {
+            rewrite ^/(sip?r?/nombre-carpeta)/(.*)$ /nombre-compuesto/$2 break;
+            proxy_pass http://127.0.0.1:3033;
+            proxy_http_version 1.1;
+            proxy_set_header Upgrade $http_upgrade;
+            proxy_set_header Connection 'upgrade';
+            proxy_set_header Host $host;
+            proxy_cache_bypass $http_upgrade;
+            proxy_cookie_path /nombre-compuesto /$1;
+        }
+```
+
+## reiniciamos el nginx
+```sh
+sudo systemctl restart nginx.service
+```
