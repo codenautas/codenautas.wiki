@@ -74,7 +74,7 @@ sudo nano /etc/nginx/sites-available/default
 ```
 
 # agregar
-
+Reemplazar nombre-carpeta(como se ve en la url) y nombre-compuesto (carpeta en /opt/npm/nombre-compuesto) como corresponda, además en proxy_pass cambiar el puerto al que esté en def-config o local-config
 ```nginx
         location ~ ^/sip?r?/nombre-carpeta/?$ {
             return 301 $scheme://$host$request_uri/menu;
